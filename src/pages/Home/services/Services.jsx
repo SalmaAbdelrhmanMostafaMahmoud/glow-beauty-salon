@@ -84,7 +84,7 @@ export default function Services() {
                 <p className="font-body text-[#8C4A5D] text-sm leading-relaxed">
                   {item.text}
                 </p>
-                <span className="inline-block mt-4 font-body text-sm font-semibold text-[#9E3656] group-hover:text-[#6A2238] transition-colors">
+                <span className=" mt-4 inline-block bg-[#9E3656] text-white px-5 py-2 rounded-full text-sm font-medium shadow-sm hover:bg-[#6A2238] hover:shadow-lg hover:-translate-y-0.5 active:scale-95 transition-all duration-300">
                   View services →
                 </span>
               </div>
