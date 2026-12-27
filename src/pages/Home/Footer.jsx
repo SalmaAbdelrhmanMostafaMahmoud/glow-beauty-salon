@@ -1,9 +1,9 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Phone, Mail, MapPin, Clock, ChevronUp } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 const quickLinks = [
-    { label: 'Home', path: "/home" },
+    { label: 'Home', path: "/" },
     { label: 'Services', path: "/services" },
     { label: 'Our Work', path: "/gallery" },
     { label: 'About Us', path: "/about" }
@@ -68,8 +68,8 @@ export default function Footer() {
                     <h3 className="font-display text-lg font-bold text-white mb-5">Quick Links</h3>
                     <ul className="space-y-3 font-body">
                         {quickLinks.map((link) => (
-                            <li key={link.slug}>
-                                <a href={link.url} className={linkClass}>
+                            <li key={link.path}>
+                                <a href={link.path} className={linkClass}>
                                     {link.label}
                                 </a>
                             </li>
@@ -82,7 +82,7 @@ export default function Footer() {
                         {serviceLinks.map((link) => (
                             <li key={link.slug}>
                                 <Link
-                                    to={'/services/${link.slug}'}
+                                    to={`/services/${link.slug}`}
                                     className={linkClass}
                                 >
                                     {link.label}

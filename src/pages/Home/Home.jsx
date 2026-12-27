@@ -3,7 +3,6 @@ import Hero from './Hero'
 import Services from './services/Services.jsx'
 import PopularServices from './PopularServices.jsx'
 import Gallery from './Gallery'
-import Footer from './Footer.jsx'
 export default function Home() {
     return (
         <>
@@ -11,7 +10,6 @@ export default function Home() {
             <Services />
             <PopularServices />
             <Gallery/>
-            <Footer/>
         </>
     )
 }
